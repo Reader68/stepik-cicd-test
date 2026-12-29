@@ -1,1 +1,1 @@
-print("Привет Stepik")
+print("Hi from Stepik")
